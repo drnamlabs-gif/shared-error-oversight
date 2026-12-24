@@ -43,7 +43,7 @@ Settings can be changed with environment variables `U` (share of facts that chan
 
 ## Pilot result (seed 0)
 
-**Preliminary proof of concept.** One seed, small models (OPT-125m). It shows the effect exists; it does not measure its size in large models. The funded project repeats the test with more seeds and larger open models.
+**Preliminary proof of concept.** One seed, small models (OPT-125m). It points in the predicted direction but does not establish the size or generality of the effect. The funded project repeats the test with more seeds and larger open models.
 
 ![Pilot](figures/pilot_seed0.png)
 
@@ -57,12 +57,12 @@ Averages over generations 6 to 10:
 | (d) Accuracy | 0.17 | 0.16 |
 
 - At generation 0, before any model has learned from another, overseers already give the same invented error five times more often than chance (0.10 against 0.02). This comes from the common pretrained model.
-- Learning from each other raises every oversight failure measure, at the same accuracy.
+- In this seed, learning from each other raised every oversight failure measure, at similar accuracy. Without more seeds there is no confidence interval, so the differences are not yet tested for reliability.
 - Accuracy falls in both conditions because 70% of each generation's text is synthetic. The pilot compares the conditions at matched accuracy; it does not model a healthy deployed system.
 
 ## Status
 
-Pilot, one seed, small models. It tests whether the effect exists, not how large it is in deployed systems. Next: more seeds, the share of fresh text needed to keep oversight working, and larger models.
+Pilot, one seed, small models. It suggests the effect; it does not establish it or measure its size in deployed systems. Next: more seeds, the share of fresh text needed to keep oversight working, and larger models.
 
 ## Background
 
