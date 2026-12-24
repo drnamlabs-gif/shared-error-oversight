@@ -43,6 +43,8 @@ Settings can be changed with environment variables `U` (share of facts that chan
 
 ## Pilot result (seed 0)
 
+**Preliminary proof of concept.** One seed, small models (OPT-125m). It shows the effect exists; it does not measure its size in large models. The funded project repeats the test with more seeds and larger open models.
+
 ![Pilot](figures/pilot_seed0.png)
 
 Averages over generations 6 to 10:
