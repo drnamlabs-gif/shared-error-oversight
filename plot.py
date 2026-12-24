@@ -28,7 +28,7 @@ for ax, (key, title, ylab) in zip(axes, PANELS):
     ax.set_title(title, fontsize=11)
     ax.set_xlabel("Generation")
     ax.set_ylabel(ylab, fontsize=9)
-    ax.set_ylim(0, 1)
+    ax.set_ylim(0, 0.1 if key == "all_miss" else 1)
     ax.grid(alpha=0.3)
 axes[1].legend(fontsize=7.5, loc="upper left")
 axes[0].legend(fontsize=8, loc="upper left")

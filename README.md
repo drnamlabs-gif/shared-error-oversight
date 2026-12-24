@@ -41,9 +41,26 @@ python plot.py 0            # figures/pilot_seed0.png
 
 Settings can be changed with environment variables `U` (share of facts that change per generation) and `F` (share of fresh text).
 
+## Pilot result (seed 0)
+
+![Pilot](figures/pilot_seed0.png)
+
+Averages over generations 6 to 10:
+
+| | Learn from each other | Learn from own text |
+|---|---|---|
+| (a) Overseer endorses the error over the true answer | 0.66 | 0.54 |
+| (b) Overseer gives the same invented error | 0.19 | 0.10 |
+| (c) All three overseers give the same wrong answer | 0.044 | 0.015 |
+| (d) Accuracy | 0.17 | 0.16 |
+
+- At generation 0, before any model has learned from another, overseers already give the same invented error five times more often than chance (0.10 against 0.02). This comes from the common pretrained model.
+- Learning from each other raises every oversight failure measure, at the same accuracy.
+- Accuracy falls in both conditions because 70% of each generation's text is synthetic. The pilot compares the conditions at matched accuracy; it does not model a healthy deployed system.
+
 ## Status
 
-Pilot, one seed, small models. It tests whether the effect exists, not how large it is in deployed systems. Results are in `results/` and the figure in `figures/`.
+Pilot, one seed, small models. It tests whether the effect exists, not how large it is in deployed systems. Next: more seeds, the share of fresh text needed to keep oversight working, and larger models.
 
 ## Background
 
